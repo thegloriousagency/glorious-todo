@@ -1,0 +1,246 @@
+GLORIOUS TODO - USER GUIDE
+===========================
+
+Welcome to Glorious Todo! This is your personal task management system designed to help you capture, organize, and complete your work efficiently.
+
+🏠 GETTING STARTED
+==================
+
+1. SIGNING IN
+   - Visit the app and enter your email address
+   - Click "Send Magic Link" 
+   - Check your email and click the link to sign in
+   - No passwords needed - just your email!
+
+2. FIRST TIME SETUP
+   - You'll land on the Inbox page
+   - This is your starting point for all task management
+   - The navigation bar at the top shows: Inbox | Today | Backlog
+
+📥 THE INBOX - YOUR CAPTURE ZONE
+================================
+
+The Inbox is where you quickly capture new tasks without worrying about organization.
+
+WHAT YOU CAN DO:
+- Add new tasks instantly using the text box at the top
+- Just type your task and press Enter or click "Add Task"
+- Tasks appear immediately in a clean list below
+- Check the box next to any task to mark it complete
+- Click on any task to expand it and add more details
+
+WHY USE THE INBOX:
+- Perfect for brain dumps and quick capture
+- No friction - just get thoughts out of your head
+- Tasks stay here until you decide to organize them
+- Keeps your mind clear for focused work
+
+🏷️ ORGANIZING YOUR TASKS
+=========================
+
+When you're ready to organize, click on any Inbox task to expand it:
+
+PROJECT TAGS:
+- Click the "Project" dropdown to assign a category
+- Choose from existing projects or type a new one
+- Examples: "Work", "Personal", "Shopping", "Home Improvements"
+- Projects help group related tasks together
+
+DUE DATES:
+- Click the calendar icon to set when something is due
+- Choose today, tomorrow, next week, or any future date
+- Due dates help you prioritize urgent work
+- Tasks with dates get colored badges (gray=future, yellow=today, red=overdue)
+
+SMART MOVEMENT:
+- As soon as you add a project OR due date, the task automatically moves to Backlog
+- This keeps your Inbox clean for new captures
+- Organized tasks live in the Backlog where you can see the big picture
+
+📋 THE BACKLOG - YOUR ORGANIZED VIEW
+====================================
+
+The Backlog shows all your organized tasks in one place.
+
+WHAT YOU'LL SEE:
+- All tasks that have projects or due dates
+- Tasks are listed with small badges showing their project and due date
+- Due date badges are color-coded for quick scanning
+- Completed tasks appear at the bottom in a separate section
+
+WHAT YOU CAN DO:
+- Click any task to expand and edit its details
+- Change projects or due dates instantly - no save button needed
+- Mark tasks complete by checking the box
+- Delete tasks you no longer need (trash icon when expanded)
+- Use "Load More" to see additional completed tasks (10 at a time)
+
+COMPLETED TASKS:
+- Completed tasks don't disappear - they move to the bottom
+- They show with strikethrough text and checked boxes
+- You can still view and edit them if needed
+- Great for reviewing what you've accomplished
+
+📅 TODAY - YOUR FOCUS VIEW
+==========================
+
+The Today page shows only what needs your attention right now.
+
+WHAT APPEARS HERE:
+- Tasks due today (yellow badges)
+- Overdue tasks (red badges) 
+- Only tasks that have due dates are shown
+- Perfect for daily planning and execution
+
+WHAT YOU CAN DO:
+- Same actions as other pages - complete, edit, delete
+- Add new tasks with projects and due dates
+- Focus on urgent work without distractions
+- Clear your daily obligations efficiently
+
+🎯 TYPICAL WORKFLOWS
+====================
+
+DAILY WORKFLOW:
+1. Start in Today to see what's urgent
+2. Complete or reschedule overdue items
+3. Work through today's tasks
+4. Switch to Inbox to capture new thoughts
+5. End in Backlog to review and plan ahead
+
+WEEKLY PLANNING:
+1. Review completed tasks in Backlog (see your progress!)
+2. Look at upcoming due dates
+3. Add projects to unorganized Inbox tasks
+4. Set due dates for the week's priorities
+5. Use Today view for daily execution
+
+BRAIN DUMP SESSION:
+1. Go to Inbox
+2. Rapidly add everything on your mind
+3. Don't worry about organization yet
+4. Come back later to add projects and dates
+5. Watch tasks automatically organize themselves
+
+🎨 VISUAL CUES & FEEDBACK
+=========================
+
+BADGES:
+- 📁 Blue project badges show what category a task belongs to
+- 📅 Gray badges show future due dates
+- 📅 Yellow badges mean "due today" 
+- 📅 Red badges mean "overdue" - needs attention!
+
+TASK STATES:
+- Normal text = active task
+- Strikethrough gray text = completed task
+- Blue highlighting = expanded task being edited
+
+INTERACTIONS:
+- Click anywhere on a task to expand and edit
+- Click outside or on another task to collapse
+- Changes save automatically as you type or select
+- Smooth animations show when tasks move between sections
+
+✨ SMART FEATURES
+=================
+
+AUTOMATIC ORGANIZATION:
+- Tasks move automatically between Inbox and Backlog
+- No manual filing needed - just add context when ready
+- Keeps your workflow smooth and natural
+
+REAL-TIME SYNC:
+- Open multiple browser tabs - they stay in sync
+- Complete a task in one tab, see it update everywhere
+- Never lose changes or get out of sync
+
+OPTIMISTIC UPDATES:
+- Actions happen immediately in the interface
+- No waiting for servers - instant feedback
+- If something fails, it reverts automatically
+
+PAGINATION:
+- Completed tasks load 10 at a time
+- Click "Load More" to see older completed work
+- Keeps the interface fast and uncluttered
+
+🎪 GETTING THINGS DONE METHODOLOGY
+===================================
+
+This app follows proven productivity principles:
+
+CAPTURE:
+- Inbox is your trusted capture zone
+- Get everything out of your head quickly
+- No decisions needed - just capture
+
+CLARIFY:
+- Click to expand and add context
+- Decide: what project does this belong to?
+- When does this need to be done?
+
+ORGANIZE:
+- Tasks automatically move to appropriate views
+- Projects group related work
+- Due dates create urgency
+
+ENGAGE:
+- Today view shows what needs attention now
+- Complete tasks and see your progress
+- Review completed work for motivation
+
+🏆 BENEFITS YOU'LL EXPERIENCE
+=============================
+
+MENTAL CLARITY:
+- Empty your mind into the Inbox
+- Stop worrying about forgetting things
+- Focus on execution, not remembering
+
+BETTER ORGANIZATION:
+- See all your projects at a glance
+- Understand your commitments
+- Balance urgent vs. important work
+
+INCREASED PRODUCTIVITY:
+- Quick capture means no lost ideas
+- Smart organization saves mental energy
+- Visual priorities guide your attention
+
+SENSE OF ACCOMPLISHMENT:
+- See completed tasks (they don't disappear!)
+- Track your progress over time
+- Feel good about what you've achieved
+
+🚀 TIPS FOR SUCCESS
+===================
+
+1. START WITH CAPTURE:
+   - Don't organize while capturing
+   - Just dump everything into Inbox first
+   - Organize in a separate session
+
+2. USE PROJECTS LIBERALLY:
+   - Create projects for any grouping that makes sense
+   - Examples: "Errands", "Calls to Make", "Weekend Projects"
+   - Projects help you batch similar work
+
+3. SET REALISTIC DUE DATES:
+   - Only set dates for things that truly have deadlines
+   - Use Today view to guide daily priorities
+   - Don't over-schedule yourself
+
+4. REVIEW REGULARLY:
+   - Check Backlog weekly to see the big picture
+   - Review completed tasks for motivation
+   - Adjust projects and dates as priorities change
+
+5. TRUST THE SYSTEM:
+   - Tasks won't get lost - everything stays visible
+   - The app will remind you what's important
+   - Focus on doing, not managing
+
+Remember: This is YOUR system. Use it in whatever way helps you get things done and feel in control of your work and life!
+
+Happy organizing! 🎉 
