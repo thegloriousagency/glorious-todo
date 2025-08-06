@@ -32,7 +32,7 @@ export default function LoginPage() {
       } else {
         setMessage('Check your inbox for a magic link!')
       }
-    } catch (error) {
+    } catch {
       setMessage('An error occurred. Please try again.')
     } finally {
       setLoading(false)

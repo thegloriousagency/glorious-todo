@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { useAuth } from '@/contexts/AuthContext'
-import { useBacklog, useTasks } from '@/hooks/useTasks'
+import { useBacklog } from '@/hooks/useTasks'
 import Navigation from '@/components/Navigation'
 import ExpandableTaskItem from '@/components/ExpandableTaskItem'
 
@@ -52,7 +52,6 @@ export default function BacklogPage() {
     return null // Will redirect to login
   }
 
-  const projectNames = Object.keys(groupedTasks).sort()
   const allTasks = Object.values(groupedTasks).flat()
 
   return (

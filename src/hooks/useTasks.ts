@@ -178,7 +178,7 @@ export const useTasks = () => {
       setTasks([])
       setLoading(false)
     }
-  }, [user])
+  }, [user, fetchTasks])
 
   // Optional: Set up realtime subscription
   useEffect(() => {
@@ -203,7 +203,7 @@ export const useTasks = () => {
     return () => {
       supabase.removeChannel(channel)
     }
-  }, [user])
+  }, [user, fetchTasks])
 
   return {
     tasks,
@@ -421,7 +421,7 @@ export const useBacklog = () => {
       setCompletedTasks([])
       setLoading(false)
     }
-  }, [user])
+  }, [user, fetchBacklogTasks, fetchCompletedTasks])
 
   return {
     backlogTasks,
@@ -477,7 +477,7 @@ export const useProjects = () => {
     if (user) {
       fetchProjects()
     }
-  }, [user])
+  }, [user, fetchProjects])
 
   return {
     projects,
@@ -626,7 +626,7 @@ export const useToday = () => {
       setTodayTasks([])
       setLoading(false)
     }
-  }, [user])
+  }, [user, fetchTodayTasks])
 
   return {
     todayTasks,

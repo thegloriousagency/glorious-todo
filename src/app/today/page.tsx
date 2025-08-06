@@ -125,7 +125,7 @@ export default function TodayPage() {
         {!tasksLoading && projectNames.length === 0 && !error && (
           <div className="text-center py-12">
             <div className="text-gray-400 text-6xl mb-4">🎉</div>
-            <h2 className="text-xl font-medium text-gray-900 mb-2">You're clear for today!</h2>
+            <h2 className="text-xl font-medium text-gray-900 mb-2">You&apos;re clear for today!</h2>
             <p className="text-gray-600 mb-4">
               No tasks are due today or overdue. Great job staying on top of things!
             </p>
